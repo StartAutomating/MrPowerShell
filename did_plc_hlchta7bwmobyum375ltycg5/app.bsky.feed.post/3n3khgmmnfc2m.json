@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1796066624553176,
+  "cursor": 27852525592,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n3khgmfbln2r",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n3khgmmnfc2m",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-11-30T19:23:44.753Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreibamexuft454op2t7hgwkc5kx76hsejxzdkypk22d4rmgz7zhzwve",
+          "uri": "at://did:plc:o7laqqc34j4v5lz663kebb6s/app.bsky.feed.post/3n3kh64zafc2t"
+        },
+        "root": {
+          "cid": "bafyreibqwmgeql6qtfjy22hje3w2pxx6ow73zhitapsrbtap3mb5evsh3i",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n3kfgprcq223"
+        }
+      },
+      "text": "🙏 don't make me feel more old.\n\nIIRC 8.3 files are from the FAT16 era.\n\nYou should be able to use com objects to get them resolved, basically by asking the VBScript engine to resolve it.\n\nAnd you should spare a thought for us old souls who had to keep filenames this short.\n\nLed to some great names"
+    },
+    "cid": "bafyreichtap6ofcab2zyq4dc6mjzkb5z52rcmsntddjbbg4bpirlub4zgm"
+  }
+}
