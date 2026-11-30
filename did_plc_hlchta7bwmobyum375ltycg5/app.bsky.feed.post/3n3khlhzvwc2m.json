@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1796066787235607,
+  "cursor": 27852656116,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n3khlhf42e2z",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n3khlhzvwc2m",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-11-30T19:26:27.717Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreifvzgas7ygwsircwd3ykkaptlnzwj4n4r4vphrzzhcgblk3wlcuma",
+          "uri": "at://did:plc:44jzoazrip6yp7o63jgvhjll/app.bsky.feed.post/3n3khdprj7s23"
+        },
+        "root": {
+          "cid": "bafyreibqwmgeql6qtfjy22hje3w2pxx6ow73zhitapsrbtap3mb5evsh3i",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n3kfgprcq223"
+        }
+      },
+      "text": "I doubt you'll need the VM.  I'd check but I'm currently working on an undervolted Raspberry Pi instead...\n\nWas actually hopping on here to complain about how Raspbian opted for a modal updater.\n\n🤷 This distracted me until it finished anyways"
+    },
+    "cid": "bafyreici5yn4sij6b4deru4lhqmisfyugvambnscc7q5bimetplxey6rxu"
+  }
+}
