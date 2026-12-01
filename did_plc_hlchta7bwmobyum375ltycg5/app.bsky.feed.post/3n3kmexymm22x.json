@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1796100358560216,
+  "cursor": 28839017362,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n3kmeylrla2o",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n3kmexymm22x",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-11-30T20:52:18.28Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreigy5bq4swmh6dwpot4rryts3exe2l3qb46oi42gsynh6ksjgygyfi",
+          "uri": "at://did:plc:3y25dryd4tv7spovjt5xd5sa/app.bsky.feed.post/3n3kmbmexit2f"
+        },
+        "root": {
+          "cid": "bafyreigumui22lrnjkwp4ixrnkvdqufxmx2wsgd5x423sfbiwuw63m3e7m",
+          "uri": "at://did:plc:hlchta7bwmobyum375ltycg5/app.bsky.feed.post/3n3kh3itwts2m"
+        }
+      },
+      "text": "Fair caveat."
+    },
+    "cid": "bafyreidn6ytxt7ajj7q46vx6ppojzej5kgio4yluworb2jrqga3j3ksz3i"
+  }
+}
