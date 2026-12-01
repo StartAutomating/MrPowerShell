@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1796099709757318,
+  "cursor": 28837385270,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n3kjmh74gf2x",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n3kjmhitx22m",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-11-30T20:02:48.196Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreih7vslmc3bssfubw4rias4er3jslzyunyqd2t3a2gwnz2j2k4cyte",
+          "uri": "at://did:plc:44jzoazrip6yp7o63jgvhjll/app.bsky.feed.post/3n3kj3pyxcs23"
+        },
+        "root": {
+          "cid": "bafyreibqwmgeql6qtfjy22hje3w2pxx6ow73zhitapsrbtap3mb5evsh3i",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n3kfgprcq223"
+        }
+      },
+      "text": "So was it just the 8.3 stuff?\n\nOr did we all miss another curveball?"
+    },
+    "cid": "bafyreicktnhgoky3bflgfqiwly53w7hojjv6feb7erp3jbwpxisx7xivqy"
+  }
+}
