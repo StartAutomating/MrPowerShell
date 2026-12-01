@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1796100207486492,
+  "cursor": 28838615868,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n3klqgojjn2r",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n3klqgf6xc2x",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-11-30T20:40:48.729Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreieu7y6dxcbkx6i44aje2rphnyzksmb2p5bqpokkgmfa3ckdstkvpy",
+          "uri": "at://did:plc:44jzoazrip6yp7o63jgvhjll/app.bsky.feed.post/3n3kljutiwc23"
+        },
+        "root": {
+          "cid": "bafyreibqwmgeql6qtfjy22hje3w2pxx6ow73zhitapsrbtap3mb5evsh3i",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n3kfgprcq223"
+        }
+      },
+      "text": "SIDs and ACLs are interesting things like that.\n\nThey're essentially a username agnostic way of providing permissions.\n\nIf they had to check that the account existed on the box, we'd all have a helluva time recovering hard drives."
+    },
+    "cid": "bafyreigdjw7bxfkogvnuee6fry3ragxawqjeebjzbrlzj64gg5exvj3hvy"
+  }
+}
