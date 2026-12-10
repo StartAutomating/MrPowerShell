@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1796931148183758,
+  "cursor": 28475417988,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n4dmlgackj2a",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n4dmlfultk2m",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-10T19:32:27.615Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreiere4aomjryef52basiv446au4ukj2dk7vl4y5dkfut2bggz57fie",
+          "uri": "at://did:plc:hlchta7bwmobyum375ltycg5/app.bsky.feed.post/3n4dmh3hnbk2m"
+        },
+        "root": {
+          "cid": "bafyreie3hmxegmftpxbppbtef5n3ivnrmdbfqm4buiqx36gsu2c6bmyghy",
+          "uri": "at://did:plc:z6gnpsdkcqthnmkgw47xsuov/app.bsky.feed.post/3n4dawgikdyc2"
+        }
+      },
+      "text": "Basically you're asking one of those questions that's surprisingly complex based on small phrasing differences, and is one of the first sorts of steps one might do to try to compromise local endpoints.\n\nCause once you know what ports are serving, you can poke at them."
+    },
+    "cid": "bafyreihoxrzlqk5265x7cfiltesb4njw4f7wqftdf5dt3bkukkyfsb2omq"
+  }
+}
