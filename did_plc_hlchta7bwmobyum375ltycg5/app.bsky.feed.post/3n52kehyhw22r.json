@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1797719042019092,
+  "cursor": 30045312823,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n52keibn5k26",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n52kehyhw22r",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-19T22:24:01.457Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreicgp7dq4wyohn6y5yteiz4asntzjyqutf64o525fqbidvamhfn53e",
+          "uri": "at://did:plc:drxrwpz7v2lociycdjcn5pzj/app.bsky.feed.post/3n52h6numic24"
+        },
+        "root": {
+          "cid": "bafyreidvbhbadth4ier6yyehxhbq5esdhzth25bmvqezgtlu35nd2nmafi",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n52delps2c2j"
+        }
+      },
+      "text": "🤷 \n\nIn my mind it's always been a scripting language first and a shell second.\n\nAgreed it's a triumph as a language.\n\nHas many strengths as a shell, too.\n\n🤷\n\nBut people tend to expect more shell, and miss the raw power."
+    },
+    "cid": "bafyreibslalk5s5un3aghx2dmstpuknyxp3jtf3vu2filmen36uc3ctdby"
+  }
+}
