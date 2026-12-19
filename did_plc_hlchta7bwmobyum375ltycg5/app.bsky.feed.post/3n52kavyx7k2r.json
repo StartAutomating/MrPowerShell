@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1797718922784062,
+  "cursor": 30045085146,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n52kawlmcq2l",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n52kavyx7k2r",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-19T22:22:01.933Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreidvbhbadth4ier6yyehxhbq5esdhzth25bmvqezgtlu35nd2nmafi",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n52delps2c2j"
+        },
+        "root": {
+          "cid": "bafyreidvbhbadth4ier6yyehxhbq5esdhzth25bmvqezgtlu35nd2nmafi",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n52delps2c2j"
+        }
+      },
+      "text": "Actually that part was a group effort.\n\nWe weren't too many days past the Melissa virus, and everyone was quite wary of the prospect of a self-propagating PowerShell email worm.\n\nSo we chose not to associate double click with \"run this thing\" and recommended Exchange block sending.\n\nWas a good call."
+    },
+    "cid": "bafyreicsilkeut5etrufdyo7jkanectlrswom4t3t4nxmlbknngmvqsjry"
+  }
+}
