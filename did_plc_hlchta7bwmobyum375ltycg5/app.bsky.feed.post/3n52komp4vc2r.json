@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1797719382739391,
+  "cursor": 30045460098,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n52kon5sqa25",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n52komp4vc2r",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-19T22:29:41.937Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreihvb5tz2sprizlhbygqtxgkp67j6sfwtclvoebh47q27q2x2h24fm",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n52kganw6s2j"
+        },
+        "root": {
+          "cid": "bafyreidvbhbadth4ier6yyehxhbq5esdhzth25bmvqezgtlu35nd2nmafi",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n52delps2c2j"
+        }
+      },
+      "text": "Oh, we've met a few times.  Normally it's about like this:\n\nYou post something clever about PowerShell or security... 😎\n\nI come out of the woodwork with stories from a couple of decades ago... 😉\n\nEverything PowerShell does is dual use 🤷.\n\nWanna know the next toy that will be misued?"
+    },
+    "cid": "bafyreiabkrewahz5sk3lmog5ulsvhhizksntoi6h5rnsbqiwhdxcebiuxi"
+  }
+}
