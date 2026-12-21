@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1797837907718112,
+  "cursor": 29131574274,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n55z2xkdob2q",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n55z2xmrk22m",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-21T07:25:07.643Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreihybeh2b5h4ivxc42rvwv3laaxvhkyg6peeil43bplzfpwzgazi4e",
+          "uri": "at://did:plc:klqxp3kiejkct4lyhjpybvgq/app.bsky.feed.post/3n55vjsz4qs2l"
+        },
+        "root": {
+          "cid": "bafyreihybeh2b5h4ivxc42rvwv3laaxvhkyg6peeil43bplzfpwzgazi4e",
+          "uri": "at://did:plc:klqxp3kiejkct4lyhjpybvgq/app.bsky.feed.post/3n55vjsz4qs2l"
+        }
+      },
+      "text": "Three to start:\n\nGet-Command gets commands\nGet-Help gets help\nGet-Member gets members.\n\nThese three commands let you feel your way around PowerShell."
+    },
+    "cid": "bafyreicuz2xu5gbgwqp4ih2neu2gy7qp7cypjrbvfudobl5vuorfhgdaim"
+  }
+}
