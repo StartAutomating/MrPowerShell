@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1798356706943572,
+  "cursor": 30082375295,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n5n4af3nth2h",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n5n4aebdok27",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-27T07:31:45.978Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreicjw65gx2an4mtugmhtzskkvswecwf5r6wgjyi2zw2cjdmfvrjuqi",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n5mv3v7j7s2v"
+        },
+        "root": {
+          "cid": "bafyreicjw65gx2an4mtugmhtzskkvswecwf5r6wgjyi2zw2cjdmfvrjuqi",
+          "uri": "at://did:plc:xraomsuf6pvh7r2cqtdwhkvm/app.bsky.feed.post/3n5mv3v7j7s2v"
+        }
+      },
+      "text": "🤔 I might be disturbed if there was one.\n\nWhat's the downside you see?"
+    },
+    "cid": "bafyreif7tcdnf3orum23irzune2otsu2qynnatw4c5qwtm2orylrfh43am"
+  }
+}
