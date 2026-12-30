@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1798659333643634,
+  "cursor": 30266732630,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n5vw3egv7225",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n5vw3c2c222b",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-30T19:35:31.073Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreidbar33wehhn54mtw5n2j7ozv6ommgkgtj5prmskqqahfzmgzcdhy",
+          "uri": "at://did:plc:hlchta7bwmobyum375ltycg5/app.bsky.feed.post/3n5vulm6gtc2b"
+        },
+        "root": {
+          "cid": "bafyreihsmgmnzr4i3fxwasdrvkr2o35ioqwltdfshuccobdj7ooflj66x4",
+          "uri": "at://did:plc:wamidydbgu3u6fk3yckaglnz/app.bsky.feed.post/3n5tni44jd32p"
+        }
+      },
+      "text": "Correcting my own typo:\n\n2. Each function should output an object pipeline of _objects_.\n\nAdding context:\n\nObjects should be as rich as possible, and should have no guarantee of serializability.\n\nThat way we're just passing pointers around in one process space."
+    },
+    "cid": "bafyreiedsowc2gml3fbprjp5t7njptpjlywh7zwtxzvzhhedexw2pw3uve"
+  }
+}
