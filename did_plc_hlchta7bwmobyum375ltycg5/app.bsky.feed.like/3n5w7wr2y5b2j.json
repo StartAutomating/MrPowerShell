@@ -1,0 +1,21 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1798669916556133,
+  "cursor": 30274242488,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n5w7wr34zj2j",
+    "operation": "create",
+    "collection": "app.bsky.feed.like",
+    "rkey": "3n5w7wr2y5b2j",
+    "record": {
+      "$type": "app.bsky.feed.like",
+      "createdAt": "2026-12-30T22:31:54.137Z",
+      "subject": {
+        "cid": "bafyreihc5fraxws36gtqmdwk4zdoy4sc2qo3n2tgjtq2xwu6kfowtaoyxu",
+        "uri": "at://did:plc:z4nga3x7kzemzw5adqx4dleh/app.bsky.feed.post/3n5w4wuyiuc2c"
+      }
+    },
+    "cid": "bafyreihamxbn6v7reqrmb5vxoi7jlijnbcxorkhmjct4mid6ghlkhr6dmm"
+  }
+}
