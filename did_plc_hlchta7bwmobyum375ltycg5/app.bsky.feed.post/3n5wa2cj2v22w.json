@@ -1,0 +1,31 @@
+{
+  "did": "did:plc:hlchta7bwmobyum375ltycg5",
+  "time_us": 1798670038325871,
+  "cursor": 30274352912,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n5wa2f5dba2d",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n5wa2cj2v22w",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-30T22:33:55.421Z",
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreihc5fraxws36gtqmdwk4zdoy4sc2qo3n2tgjtq2xwu6kfowtaoyxu",
+          "uri": "at://did:plc:z4nga3x7kzemzw5adqx4dleh/app.bsky.feed.post/3n5w4wuyiuc2c"
+        },
+        "root": {
+          "cid": "bafyreihc5fraxws36gtqmdwk4zdoy4sc2qo3n2tgjtq2xwu6kfowtaoyxu",
+          "uri": "at://did:plc:z4nga3x7kzemzw5adqx4dleh/app.bsky.feed.post/3n5w4wuyiuc2c"
+        }
+      },
+      "text": "ISE was / is great in it's ways.\n\nIt was deprecated because it was made on top of editor tooling that never became popular, and is slow.\n\nStill need to make a better host one of these days...\n\n🤔"
+    },
+    "cid": "bafyreie546ow7voabxvq7xhftt7ogpeyzzof2apxyvenz42tq4a4bboei4"
+  }
+}
